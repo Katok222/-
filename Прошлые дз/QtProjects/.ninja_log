@@ -1,0 +1,18 @@
+# ninja log v6
+12	1273	7910572593616012	TwoWindowsWidgets_autogen/timestamp	f53157835a1dfb86
+12	1273	7910572593616012	C:/Users/DNS/Desktop/QtProjects/TwoWindowsWidgets_autogen/mocs_compilation.cpp	f53157835a1dfb86
+12	1273	7910572593616012	TwoWindowsWidgets_autogen/mocs_compilation.cpp	f53157835a1dfb86
+12	1273	7910572593616012	C:/Users/DNS/Desktop/QtProjects/TwoWindowsWidgets_autogen/timestamp	f53157835a1dfb86
+1283	7981	7910572594679638	CMakeFiles/TwoWindowsWidgets.dir/TwoWindowsWidgets_autogen/mocs_compilation.cpp.obj	20ce9b43f569424
+1286	7985	7910572594710741	CMakeFiles/TwoWindowsWidgets.dir/main.cpp.obj	252610ce4f9eca4c
+8267	8697	7910572664518764	TwoWindowsWidgets.exe	a4a803c7fa4978c4
+1288	8266	7910572594737070	CMakeFiles/TwoWindowsWidgets.dir/mainwindow.cpp.obj	7d9f33eb58cf294b
+27	1583	7910589637766007	TwoWindowsWidgets_autogen/timestamp	f53157835a1dfb86
+27	1583	7910589637766007	TwoWindowsWidgets_autogen/mocs_compilation.cpp	f53157835a1dfb86
+27	1583	7910589637766007	C:/Users/DNS/Desktop/QtProjects/TwoWindowsWidgets_autogen/timestamp	f53157835a1dfb86
+27	1583	7910589637766007	C:/Users/DNS/Desktop/QtProjects/TwoWindowsWidgets_autogen/mocs_compilation.cpp	f53157835a1dfb86
+1589	10249	7910589638969277	CMakeFiles/TwoWindowsWidgets.dir/main.cpp.obj	252610ce4f9eca4c
+1596	10273	7910589639027600	CMakeFiles/TwoWindowsWidgets.dir/secondwindow.cpp.obj	441601579cd29797
+1586	10289	7910589638931741	CMakeFiles/TwoWindowsWidgets.dir/TwoWindowsWidgets_autogen/mocs_compilation.cpp.obj	20ce9b43f569424
+1592	10366	7910589639000051	CMakeFiles/TwoWindowsWidgets.dir/mainwindow.cpp.obj	7d9f33eb58cf294b
+10367	10857	7910589726739331	TwoWindowsWidgets.exe	4a23c89539df65ac

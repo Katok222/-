@@ -1,0 +1,9 @@
+C:/Users/DNS/Desktop/QtProjects/CMakeFiles/TwoWindowsWidgets.dir
+C:/Users/DNS/Desktop/QtProjects/CMakeFiles/edit_cache.dir
+C:/Users/DNS/Desktop/QtProjects/CMakeFiles/rebuild_cache.dir
+C:/Users/DNS/Desktop/QtProjects/CMakeFiles/list_install_components.dir
+C:/Users/DNS/Desktop/QtProjects/CMakeFiles/install.dir
+C:/Users/DNS/Desktop/QtProjects/CMakeFiles/install/local.dir
+C:/Users/DNS/Desktop/QtProjects/CMakeFiles/install/strip.dir
+C:/Users/DNS/Desktop/QtProjects/CMakeFiles/TwoWindowsWidgets_autogen_timestamp_deps.dir
+C:/Users/DNS/Desktop/QtProjects/CMakeFiles/TwoWindowsWidgets_autogen.dir

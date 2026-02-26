@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "KFL0l5JeDEE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\DNS\\Desktop\\AutoPartsPurchase\\AutoPartsPurchase\\AutoPartsPurchase.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\DNS\\.nuget\\packages\\system.data.oledb\\10.0.1\\system.data.oledb.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

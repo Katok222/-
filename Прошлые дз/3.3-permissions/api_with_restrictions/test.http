@@ -1,0 +1,44 @@
+### 1️⃣ Получение токена
+POST http://127.0.0.1:8000/api/auth/token/login/
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "3556"
+}
+
+### 👇 Когда получишь токен, вставь его в YOUR_TOKEN в следующих запросах.
+
+### 2️⃣ Просмотр списка объявлений (GET)
+GET http://127.0.0.1:8000/api/advertisements/
+Authorization: Token YOUR_TOKEN
+
+### 3️⃣ Создание нового объявления (POST)
+POST http://127.0.0.1:8000/api/advertisements/
+Authorization: Token YOUR_TOKEN
+Content-Type: application/json
+
+{
+  "title": "Новое объявление",
+  "description": "Описание объявления",
+  "status": "OPEN"
+}
+
+### 4️⃣ Просмотр конкретного объявления (GET)
+GET http://127.0.0.1:8000/api/advertisements/1/
+Authorization: Token YOUR_TOKEN
+
+### 5️⃣ Изменение объявления (PUT)
+PUT http://127.0.0.1:8000/api/advertisements/1/
+Authorization: Token YOUR_TOKEN
+Content-Type: application/json
+
+{
+  "title": "Обновлённый заголовок",
+  "description": "Обновлённое описание",
+  "status": "CLOSED"
+}
+
+### 6️⃣ Удаление объявления (DELETE)
+DELETE http://127.0.0.1:8000/api/advertisements/1/
+Authorization: Token YOUR_TOKEN
